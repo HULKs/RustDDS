@@ -11,7 +11,7 @@ pub struct ProtocolVersion {
 }
 
 impl ProtocolVersion {
-  pub const THIS_IMPLEMENTATION: Self = Self::PROTOCOLVERSION_2_4;
+  pub const THIS_IMPLEMENTATION: Self = Self::PROTOCOLVERSION_2_3;
 
   // Specification defines this, but not necessarily used.
   pub const PROTOCOLVERSION_1_0: Self = Self { major: 1, minor: 0 };
